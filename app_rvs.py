@@ -88,5 +88,5 @@ def cadastroUsuario(nome_usuario):
     return render_template("t_cadastro.html", nome_login = nome_usuario ) 
 
 if __name__ == "__main__": 
-     app_rvs.run(port = 8000) 
+     app_rvs.run(port = 5000) 
      
