@@ -69,9 +69,9 @@ def autenticar():
 """  FUNÇÕES Auxiliares """
 # Base de dados de login e senha usando um dicionário com o par chave:valor -> usuario:senha
 tabelaUsuarios = {
-    "robrvs": "jfk<>en",
-    "rob.rvs": "jeh<>en",
-    "rob_rvs": "jcarter<>en"
+    "robrvs": "jfk123",
+    "rob.rvs": "jfk123",
+    "rob_rvs": "jfk123"
 }
 
 # Verificação de login e senha
